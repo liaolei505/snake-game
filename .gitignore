@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+high_score.txt
+build/
+dist/
+*.spec.bak
+venv/
+.venv/
+.vscode/
+.idea/
